@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style type="text/css">
+        #hh {
+            border: 1px solid black;
+            padding: 10px;
+            background: linear-gradient(rgb(194, 211, 238), rgb(32, 32, 160), rgb(194, 211, 238));
+        }
+    </style>
+</head>
+
+<body>
+    <form id="hh" action="#" method="get" enctype="application/x-www-form-urlencoded">
+        <fieldset>
+
+            <legend> clients</legend>
+            <table cellspacing="8">
+                <tr>
+                    <td><label for="">civilité:</label></td>
+                    <td><label for="">madmmosielle</label>
+                        <input type="radio" id="madmmosielle " name="civilité">
+                    </td>
+
+
+                    <td><label for="">madamme</label></td>
+                    <td>
+                        <input type="radio" id="madamme " name="civilité">
+                    </td>
+
+
+                    <td><label for="">monsieur</label></td>
+                    <td><input type="radio" id=" monsieur" name="civilité">
+                    </td>
+                </tr>
+
+                <tr>
+                    <td><label for="">nom/prénom:</label></td>
+                    <td><input type="text" id=" civilité" name="nom/prénom"></td>
+                </tr>
+
+
+
+                <tr>
+                    <td><label for="">adress:</label></td>
+                    <td> <input maxlength="10" type="text" id=" " name="adress">
+                    </td>
+                </tr>
+                <tr>
+                    <td><label for="">code postalle:</label></td>
+                    <td>
+                        <input maxlength="6" type="text" id=" " name="code postalle">
+                    </td>
+
+                </tr>
+                <tr>
+                    <td><label for="">localisation:</label></td>
+                    <td> <input type="text" name="localisation" id="" placeholder="agadir"></td>
+
+                </tr>
+                <tr>
+                    <td> <label for=""> pays:</label></td>
+                    <td>
+                        <select id="pays">
+                            <option>maroc</option>
+                            <option>brazil</option>
+                            <option>turc</option>
+                            <option>france</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td><label for="">plateforme(s):</label> </td>
+
+                    <td> <input type="checkbox" name="plateforme(s)" id=""> <label for="">windows</label> </td>
+
+                    <td> <input type="checkbox" name="plateforme(s)" id=""><label for="">macintoch</label> </td>
+
+                    <td> <input type="checkbox" name="plateforme(s)" id=""><label for="">unix</label></td>
+
+
+
+
+
+                </tr>
+                <tr>
+
+                    <td><label for="">application: &nbsp;</label></td>
+                    <td> <select id="application" multiple>
+                            <option>instagram</option>
+                            <option>facbook</option>
+                            <option>watsepp</option>
+                        </select></td>
+                </tr>
+
+
+
+            </table>
+        </fieldset>
+        <fieldset>
+            <legend>action</legend>
+
+
+            <input type="submit" value="soumettre formulaire">
+            <input type="reset" value="effacer">
+
+
+
+        </fieldset>
+
+
+    </form>
+
+</body>
+
+</html>
